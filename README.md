@@ -37,7 +37,7 @@ Representing **Indian Institute of Technology Guwahati**, our team secured first
 
 ## 🎥 Project Demonstration
 
-- [**Watch Our Testing and Demonstration Video**]([https://www.youtube.com/watch?v=nztHJJ1T19E])
+- [**Watch Our Testing and Demonstration Video**](https://www.youtube.com/watch?v=nztHJJ1T19E)
 
 
 ---
