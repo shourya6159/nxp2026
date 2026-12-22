@@ -1,12 +1,20 @@
 # NXP Cup India 2026 – Autonomous Medical Response Buggy
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/NXP%20Cup%20India-2026-blue?style=for-the-badge](https://img.shields.io/badge/NXP%20Cup%20India-2026-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Result-National%20Winner-gold?style=for-the-badge](https://img.shields.io/badge/Result-National%20Winner-gold?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/ROS-2-22314E?style=for-the-badge&logo=ros](https://img.shields.io/badge/ROS-2-22314E?style=for-the-badge\&logo=ros)" />   \<img src="[https://img.shields.io/badge/Computer-Vision-green?style=for-the-badge](https://img.shields.io/badge/Computer-Vision-green?style=for-the-badge)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/NXP%20Cup%20India-2026-blue?style=for-the-badge" alt="NXP Cup India 2026" />
+  <img src="https://img.shields.io/badge/Result-National%20Winner-gold?style=for-the-badge" alt="National Winner" />
+  <img src="https://img.shields.io/badge/ROS-2-22314E?style=for-the-badge&logo=ros" alt="ROS 2" />
+  <img src="https://img.shields.io/badge/Computer-Vision-green?style=for-the-badge" alt="Computer Vision" />
+</p>
 
-\<p align="center">   \<b>1st Prize – NXP Cup India 2026 Grand Finale\</b>\<br>   Indian Institute of Technology Guwahati \</p>
+<p align="center">
+  <b>1st Prize – NXP Cup India 2026 Grand Finale</b><br>
+  Indian Institute of Technology Guwahati
+</p>
 
-An autonomous medical response buggy developed for the **NXP Cup India 2026**, designed to navigate a smart-city environment, detect road boundaries, recognize traffic signs, scan QR codes, avoid obstacles and transport patients to their assigned hospitals.
+An autonomous medical response buggy developed for the **NXP Cup India 2026**, designed to navigate a smart-city environment, detect road boundaries, recognize traffic signs, scan QR codes, avoid obstacles, and transport patients to their assigned hospitals.
 
-The project integrates computer vision, ROS 2, LiDAR-based perception, deep learning and autonomous vehicle control to accomplish a complete emergency medical response mission.
+The project integrates computer vision, ROS 2, LiDAR-based perception, deep learning, and autonomous vehicle control to accomplish a complete emergency medical response mission.
 
 ---
 
@@ -29,9 +37,8 @@ Representing **Indian Institute of Technology Guwahati**, our team secured first
 
 ## 🎥 Project Demonstration
 
-[**Watch Our Testing and Demonstration Video**](https://lnkd.in/dgfBi34u)
-
-[**LinkedIn Announcement – Atul Raj**](https://in.linkedin.com/in/hey-its-atul-raj)
+- [**Watch Our Testing and Demonstration Video**](https://lnkd.in/dgfBi34u)
+- [**LinkedIn Announcement – Atul Raj**](https://in.linkedin.com/in/hey-its-atul-raj)
 
 ---
 
@@ -51,8 +58,7 @@ The buggy must autonomously:
 8. Avoid obstacles and complete all missions within the allotted time.
 9. Exit the city and complete the bonus parking task.
 
-**Official Problem Statement:**
-[NXP-Robotics/NXP_CUP_INDIA_2026](https://github.com/NXP-Robotics/NXP_CUP_INDIA_2026)
+**Official Problem Statement:** [NXP-Robotics/NXP_CUP_INDIA_2026](https://github.com/NXP-Robotics/NXP_CUP_INDIA_2026)
 
 ---
 
@@ -60,7 +66,8 @@ The buggy must autonomously:
 
 The project was developed and tested using the NXP B3RB platform and its ROS 2-based simulation environment.
 
-
+<!-- Add your simulation screenshot below if you have one -->
+<!-- ![Simulation Environment](path/to/image.png) -->
 
 *Reference simulation environment from the official NXP Cup India 2026 repository.*
 
@@ -76,9 +83,9 @@ flowchart TD
     A --> C[Traffic Sign Recognition]
     A --> D[QR Code Detection]
 
-    B --> E[/edge_vectors]
-    C --> F[/sign_board_detection]
-    D --> G[/qr_detection]
+    B --> E["/edge_vectors"]
+    C --> F["/sign_board_detection"]
+    D --> G["/qr_detection"]
 
     H[LiDAR Sensor] --> I[Obstacle Detection]
     I --> J[Parking and Navigation]
@@ -158,9 +165,7 @@ Detected information is published through `/qr_detection`.
 - `train_lidar.py`
 - `lidar_parking_model.pth`
 
-The LiDAR module provides distance information for obstacle-related navigation and parking.
-
-The repository also contains a neural network-based parking model trained using collected LiDAR data.
+The LiDAR module provides distance information for obstacle-related navigation and parking. The repository also contains a neural network-based parking model trained using collected LiDAR data.
 
 ### 5. Autonomous Line Following and Mission Control
 
@@ -200,27 +205,16 @@ It handles:
 
 ```text
 nxp2026/
-│
 ├── b3rb_ros_edge_vectors.py
-│
 ├── b3rb_ros_line_follower.py
-│
 ├── b3rb_ros_object_recog.py
-│
 ├── b3rb_ros_qr_detector.py
-│
 ├── lidar_data_collector.py
-│
 ├── train.py
-│
 ├── train_lidar.py
-│
 ├── best.pt
-│
 ├── lidar_parking_model.pth
-│
 ├── __init__.py
-│
 └── 2586.zip
 ```
 
@@ -242,7 +236,7 @@ The recommended environment follows the official competition setup:
 - PyTorch
 - Ultralytics
 
-For complete installation instructions, dependencies, workspace configuration and simulation setup, refer to the [official NXP Cup India 2026 repository](https://github.com/NXP-Robotics/NXP_CUP_INDIA_2026).
+For complete installation instructions, dependencies, workspace configuration, and simulation setup, refer to the [official NXP Cup India 2026 repository](https://github.com/NXP-Robotics/NXP_CUP_INDIA_2026).
 
 ---
 
@@ -265,5 +259,4 @@ Special thanks to Robotics Club IITG and the NXP team for their guidance and sup
 
 From learning ROS and working with simulation environments to testing an autonomous buggy on real hardware, this project was an opportunity to explore the practical challenges of autonomous robotics.
 
-Securing **1st Prize at the NXP Cup India 2026 Grand Finale** was the result of teamwork, continuous experimentation, debugging and iterative development.
-
+Securing **1st Prize at the NXP Cup India 2026 Grand Finale** was the result of teamwork, continuous experimentation, debugging, and iterative development.
