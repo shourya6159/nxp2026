@@ -37,8 +37,8 @@ Representing **Indian Institute of Technology Guwahati**, our team secured first
 
 ## 🎥 Project Demonstration
 
-- [**Watch Our Testing and Demonstration Video**](https://lnkd.in/dgfBi34u)
-- [**LinkedIn Announcement – Atul Raj**](https://in.linkedin.com/in/hey-its-atul-raj)
+- [**Watch Our Testing and Demonstration Video**]([https://www.youtube.com/watch?v=nztHJJ1T19E])
+
 
 ---
 
